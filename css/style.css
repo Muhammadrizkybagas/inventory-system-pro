@@ -1,0 +1,412 @@
+/* PAGE */
+
+:root {
+    --purple-1: #4a148c;
+    --purple-2: #7e57c2;
+    --purple-3: #9c86fc;
+    --dark-bg: #0f0029;
+    --card-bg: rgba(255, 255, 255, 0.08);
+    --text-light: #e0d4ff;
+    --text-muted: #b0a0d6;
+}
+
+::placeholder {
+    color: #fff;
+    opacity: 1;
+  }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1a0033, #0f0029, #000000);
+    background-attachment: fixed;
+    color: var(--text-light);
+    min-height: 100vh;
+}
+
+/* Navbar Dark Purple Elegan */
+.navbar {
+    background: linear-gradient(135deg, var(--purple-1), #6a2bb8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+.nav-link {
+    font-weight: 500;
+    transition: all 0.3s;
+}
+.nav-link:hover, .nav-link.active {
+    color: #ffffff !important;
+    text-shadow: 0 0 10px rgba(255,255,255,0.4);
+}
+.dropdown-menu {
+    background: rgba(30, 10, 70, 0.95);
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+.dropdown-item {
+    color: #e0d4ff;
+}
+.dropdown-item:hover {
+    background: rgba(156, 134, 252, 0.3);
+    color: white;
+}
+
+/* Content Area */
+.content {
+    padding-top: 90px;
+    padding-bottom: 60px;
+    min-height: 80vh;
+}
+
+/* Card Modern Glass */
+.card {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    color: var(--text-light);
+}
+.card-header {
+    background: rgba(255,255,255,0.05);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+/* Tombol Purple Gradient */
+.btn-purple {
+    background: linear-gradient(135deg, #7e57c2, #4a148c);
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.4s;
+    box-shadow: 0 5px 15px rgba(126, 87, 194, 0.4);
+}
+.btn-purple:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(126, 87, 194, 0.6);
+    background: linear-gradient(135deg, #9c7be0, #6a2bb8);
+}
+
+/* Alert & Badge */
+.alert {
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+}
+.badge {
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: rgba(0,0,0,0.4);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+.footer a {
+    color: #bb86fc;
+    text-decoration: none;
+}
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard Welcome */
+.welcome-text {
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+    margin: 60px 0;
+    background: linear-gradient(90deg, #bb86fc, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 30px rgba(187,134,252,0.3);
+}
+.subwelcome {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+}
+
+/* Table Dark Mode */
+.table {
+    background: rgba(255,255,255,0.05);
+    color: #e0d4ff;
+}
+.table thead {
+    background: rgba(126, 87, 194, 0.3);
+}
+
+/* END PAGE */
+
+/* ================================================================================== */
+
+/* SHOW BARANG */
+
+:root {
+    --purple-1: #4a148c;
+    --purple-2: #7e57c2;
+    --purple-3: #bb86fc;
+    --cyan-glow: #00e6c3;
+    --text-light: #e0d4ff;
+}
+
+.text-purple-100 { color: #e0d4ff; }
+.text-purple-200 { color: #bb86fc; }
+.text-cyan-glow { color: #00e6c3; text-shadow: 0 0 15px rgba(0,230,195,0.6); }
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.bg-gradient-purple {
+    background: linear-gradient(135deg, #6a2bb8, #9c86fc);
+}
+
+.btn-cyan-glow {
+    background: linear-gradient(135deg, #00e6c3, #00b894);
+    color: white !important;
+    box-shadow: 0 10px 30px rgba(0, 230, 195, 0.4);
+    transition: all 0.4s;
+    border: none;
+}
+.btn-cyan-glow:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 230, 195, 0.6);
+}
+
+.btn-purple-outline {
+    background: transparent;
+    border: 2px solid #bb86fc;
+    color: #bb86fc;
+    transition: all 0.3s;
+}
+.btn-purple-outline:hover {
+    background: #bb86fc;
+    color: #12005e !important;
+    transform: translateY(-2px);
+}
+
+.btn-danger-subtle {
+    background: rgba(220, 53, 69, 0.2);
+    color: #ff6b6b;
+    border: none;
+}
+.btn-danger-subtle:hover {
+    background: #dc3545;
+    color: white;
+}
+
+.shadow-purple-lg { 
+    box-shadow: 0 20px 50px rgba(122, 87, 194, 0.5); 
+}
+
+.tr-hover {
+    transition: all 0.4s;
+}
+.tr-hover:hover {
+    background: rgba(187, 134, 252, 0.2) !important;
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+/* DataTables Dark Mode */
+.dataTables_wrapper .dataTables_length select
+{ background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); color: white; border-radius: 12px; padding: 8px; }
+.dataTables_wrapper .dataTables_filter input        { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); color: white; border-radius: 12px; padding: 10px 16px; }
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter,
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_paginate { color: #e0d4ff !important; }
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: linear-gradient(135deg, #7e57c2, #4a148c) !important;
+    border: none !important;
+    color: white !important;
+    border-radius: 8px;
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: #bb86fc !important;
+    color: #12005e !important;
+}
+
+/* END SHOW BARANG */
+
+/* ================================================================================= */
+
+/* SHOW PEMBELIAN */
+
+:root {
+    --purple-glow: #bb86fc;
+    --cyan-glow: #00e6c3;
+    --text-light: #e0d4ff;
+}
+.text-purple-100 { color: #e0d4ff; }
+.text-purple-200 { color: #bb86fc; }
+.text-cyan-glow { color: #00e6c3; text-shadow: 0 0 20px rgba(0,230,195,0.7); }
+.text-success { color: #00e6a3; }
+.text-warning { color: #ffd43b; }
+
+.glass-card {
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+.bg-gradient-purple { background: linear-gradient(135deg, #6a2bb8, #9c86fc); }
+
+.btn-cyan-glow {
+    background: linear-gradient(135deg, #00e6c3, #00b894);
+    color: white !important;
+    box-shadow: 0 10px 30px rgba(0,230,195,0.4);
+    transition: all 0.4s;
+}
+.btn-cyan-glow:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,230,195,0.6); }
+
+.btn-purple-glow {
+    background: linear-gradient(135deg, #9c86fc, #7e57c2);
+    color: white !important;
+    box-shadow: 0 10px 30px rgba(187,134,252,0.4);
+    transition: all 0.4s;
+}
+.btn-purple-glow:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(187,134,252,0.6); }
+
+.btn-success-glow {
+    background: linear-gradient(135deg, #51cf66, #37b24d);
+    color: white !important;
+    box-shadow: 0 10px 30px rgba(81,207,102,0.4);
+}
+.btn-success-glow:hover { transform: translateY(-3px); }
+
+.shadow-purple-lg { box-shadow: 0 20px 50px rgba(122,87,194,0.5); }
+
+.tr-hover { transition: all 0.4s; }
+.tr-hover:hover {
+    background: rgba(187,134,252,0.2) !important;
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.placeholder {
+    color: #bb86fc;
+}
+
+/* END SHOW PEMBELIAN */
+
+/* =========================================================================== */
+
+/* SHOW PELANGGAN */
+
+:root {
+    --purple-1: #4a148c;
+    --purple-2: #7e57c2;
+    --purple-3: #bb86fc;
+    --cyan-glow: #00e6c3;
+    --text-light: #e0d4ff;
+}
+
+.text-purple-100 { color: #e0d4ff; }
+.text-purple-200 { color: #bb86fc; }
+.text-cyan-glow { color: #00e6c3; text-shadow: 0 0 20px rgba(0,230,195,0.8); }
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.bg-gradient-purple {
+    background: linear-gradient(135deg, #6a2bb8, #9c86fc);
+}
+
+.btn-cyan-glow {
+    background: linear-gradient(135deg, #00e6c3, #00b894);
+    color: white !important;
+    box-shadow: 0 10px 30px rgba(0, 230, 195, 0.4);
+    transition: all 0.4s;
+    border: none;
+}
+.btn-cyan-glow:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 230, 195, 0.6);
+}
+
+.btn-purple-outline {
+    background: transparent;
+    border: 2px solid #bb86fc;
+    color: #bb86fc;
+    transition: all 0.3s;
+}
+.btn-purple-outline:hover {
+    background: #bb86fc;
+    color: #12005e !important;
+    transform: translateY(-2px);
+}
+
+.btn-danger-subtle {
+    background: rgba(220, 53, 53, 69, 0.2);
+    color: #ff6b6b;
+    border: none;
+}
+.btn-danger-subtle:hover {
+    background: #dc3545;
+    color: white;
+}
+
+.shadow-purple-lg { 
+    box-shadow: 0 20px 50px rgba(122, 87, 194, 0.5); 
+}
+
+.tr-hover {
+    transition: all 0.4s;
+}
+.tr-hover:hover {
+    background: rgba(187, 134, 252, 0.2) !important;
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+/* DataTables Dark Purple Theme */
+.dataTables_wrapper .dataTables_length select,
+.dataTables_wrapper .dataTables_filter input {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    border-radius: 12px;
+    padding: 8px 12px;
+}
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter,
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_paginate {
+    color: #e0d4ff !important;
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: linear-gradient(135deg, #7e57c2, #4a148c) !important;
+    border: none !important;
+    color: white !important;
+    border-radius: 8px;
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: #bb86fc !important;
+    color: #12005e !important;
+}
+
+/* END SHOW PELANGGAN */
